@@ -10,3 +10,11 @@ The following directories relate to
 + countSynchronisedByObjectWrong
 + countSynchronisedExternally
 + hello
+
+## Worksheet
+
++ Q1 mystery
++ Q2 textLoop
++ Q3 textLoop
++ Q4 increaser
++ Q5 bankAccount
