@@ -8,6 +8,10 @@ The following directories relate to
 + clients
 + servers
 
+## Extra
+
++ webCounter - client and server for a webpage visit counter
+
 ## Worksheet
 
 + Q2 pizza
