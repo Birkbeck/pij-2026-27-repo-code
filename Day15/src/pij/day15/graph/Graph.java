@@ -76,7 +76,7 @@ public class Graph<E> {
     }
 
     /**
-     * Returns a list with the data stored in the nodes that are reachable
+     * Returns a Set with the data stored in the nodes that are reachable
      * from the node at <code>fromIndex</code>.
      *
      * @param fromIndex the index of the node from which we want to collect
